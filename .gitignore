@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env*.local
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.vercel
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Bot output
+merit-bot/report_*.csv
+
+# Editor / tools
+.claude/
+.vscode/
+.DS_Store
+Thumbs.db
