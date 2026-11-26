@@ -1,0 +1,351 @@
+:root {
+  --bg: #f1f5f9;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+
+  --college: #2563eb;
+  --college-bg: #dbeafe;
+  --university: #7c3aed;
+  --university-bg: #ede9fe;
+  --national: #d97706;
+  --national-bg: #fef3c7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h1 {
+  margin: 0.25rem 0 0.5rem;
+  font-size: 1.6rem;
+}
+
+h2 {
+  margin: 0 0 1rem;
+  font-size: 1.15rem;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.small {
+  font-size: 0.85rem;
+}
+
+/* ---------- layout ---------- */
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+}
+
+.header {
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 14px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+/* ---------- forms ---------- */
+
+label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin: 12px 0 6px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 11px 12px;
+  font-size: 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: white;
+  font-family: inherit;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: 1px;
+}
+
+button {
+  padding: 11px 22px;
+  font-size: 1rem;
+  font-family: inherit;
+  cursor: pointer;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+button:hover {
+  background: var(--primary-hover);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.link-button {
+  background: none;
+  color: var(--primary);
+  padding: 0;
+  font-size: inherit;
+}
+
+.link-button:hover {
+  background: none;
+  text-decoration: underline;
+}
+
+.alert {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border-radius: 8px;
+}
+
+.alert.success {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.alert.error {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* ---------- login ---------- */
+
+.login-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 400px;
+}
+
+.login-card button {
+  width: 100%;
+  margin-top: 20px;
+}
+
+/* ---------- dashboard ---------- */
+
+.total-card {
+  text-align: center;
+}
+
+.total-number {
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 6px 0;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.category-grid .card {
+  margin-bottom: 0;
+}
+
+.category {
+  border-top: 4px solid var(--border);
+}
+
+.category.college {
+  border-top-color: var(--college);
+}
+
+.category.university {
+  border-top-color: var(--university);
+}
+
+.category.national {
+  border-top-color: var(--national);
+}
+
+.category-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.subtotal {
+  font-weight: 700;
+}
+
+.merit-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.merit-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.merit-list li:last-child {
+  border-bottom: none;
+}
+
+.points {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* ---------- badges & tags ---------- */
+
+.badge,
+.tag {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badge.student {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.badge.council {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.tag.college {
+  background: var(--college-bg);
+  color: var(--college);
+}
+
+.tag.university {
+  background: var(--university-bg);
+  color: var(--university);
+}
+
+.tag.national {
+  background: var(--national-bg);
+  color: var(--national);
+}
+
+/* ---------- council ---------- */
+
+.activity-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-end;
+}
+
+.activity-form .field {
+  flex: 1 1 160px;
+}
+
+.activity-form .field.grow {
+  flex: 3 1 260px;
+}
+
+.activity-form .field.narrow {
+  flex: 0 1 120px;
+}
+
+.activity-form .full {
+  flex-basis: 100%;
+}
+
+.key-in-row {
+  display: flex;
+  gap: 10px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+th {
+  font-size: 0.85rem;
+  color: var(--muted);
+  font-weight: 600;
+}
